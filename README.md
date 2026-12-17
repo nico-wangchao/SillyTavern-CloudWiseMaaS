@@ -22,7 +22,7 @@ Clone into SillyTavern's third-party extensions folder:
 
 ```sh
 cd SillyTavern/public/scripts/extensions/third-party
-git clone https://github.com/<your-org>/SillyTavern-CloudWiseMaaS cloudwise-maas
+git clone https://github.com/nico-wangchao/SillyTavern-CloudWiseMaaS cloudwise-maas
 ```
 
 Or copy this folder there and restart SillyTavern.
