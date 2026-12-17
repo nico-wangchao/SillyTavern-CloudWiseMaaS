@@ -1,0 +1,16 @@
+{
+    "display_name": "CloudWise MaaS",
+    "author": "CloudWise",
+    "version": "1.0.0",
+    "homePage": "https://maas-us.cloudwise.ai/",
+    "js": "index.js",
+    "loading_order": 100,
+    "auto_update": false,
+    "hooks": {
+        "activate": "onActivate",
+        "enable": "onActivate",
+        "disable": "onDisable",
+        "delete": "onDisable",
+        "clean": "onDisable"
+    }
+}
