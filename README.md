@@ -13,22 +13,21 @@ extension adds over typing that in by hand:
 
 ## Requirements
 
-SillyTavern **1.20.0** or newer. Until that release ships, run SillyTavern's `staging` branch — the
-Custom provider API this extension registers against is not in 1.19.x.
+SillyTavern **1.20.0** or newer. The Custom provider API this extension registers against is not in
+1.19.x. `custom-providers.js` ships in the 1.20.x releases.
 
 ## Install
 
-Clone into SillyTavern's third-party extensions folder:
+1. In SillyTavern, open **Extensions > Install extension**.
+2. Paste this repository's URL and confirm:
+   `https://github.com/nico-wangchao/SillyTavern-CloudWiseMaaS`
 
-```sh
-cd SillyTavern/public/scripts/extensions/third-party
-git clone https://github.com/nico-wangchao/SillyTavern-CloudWiseMaaS cloudwise-maas
-```
+## Connect
 
-Or copy this folder there and restart SillyTavern.
-
-Then open **API Connections → Chat Completion Source**, choose **CloudWise MaaS** under
-**Custom Providers**, paste a key and click **Connect**.
+1. Open **API Connections** and set **API** to **Chat Completion**.
+2. Under **Chat Completion Source**, pick **CloudWise MaaS** in the **Custom Providers** group.
+3. Enter your API key, or pick one you saved before.
+4. Click **Connect**, then choose a model.
 
 ## Getting a key
 
